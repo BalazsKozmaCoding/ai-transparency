@@ -21,7 +21,7 @@ One more form: **all AI, not reviewed by a human** means no person took part. Re
 
 <sub>(<a href="#approved-sections">approved</a> at <code>a1b2c3d</code>)</sub>
 
-A note like this in the bottom right corner of a section means a person read that section and accepted it. The code is the version they read; click it to see what has changed since. A section without the note is not approved yet, and the line at the top then says **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> **in marked sections**.
+A note like this in the right corner, at the end of a section or right under its heading, means a person read that section and accepted it. The code is the version they read; click it to see what has changed since. A section without the note is not approved yet, and the line at the top then says **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> **in marked sections**.
 
 ## Writing the line (for AI agents)
 
@@ -70,7 +70,7 @@ The hash names the commit whose version of the document was approved; a commit c
 
 A human may approve a document in parts ([Approved sections](#approved-sections) shows how readers see it):
 
-- At the end of each approved section (after its subsections, if it has any), add a right-aligned note. It is HTML because Markdown cannot align right:
+- Add a right-aligned note to each approved section. It is HTML because Markdown cannot align right:
 
   ```html
   <p align="right"><sub>(<a href="https://github.com/BalazsKozmaCoding/ai-transparency#approved-sections">approved</a> at <a href="https://github.com/OWNER/REPO/compare/a1b2c3d...BRANCH"><code>a1b2c3d</code></a>)</sub></p>
@@ -81,7 +81,12 @@ A human may approve a document in parts ([Approved sections](#approved-sections)
 - When the human approves the whole document at once, remove the section notes and give the line one hash.
 - Do not rewrite the branch's history after an approval: the hash would leave the branch. If it happens, the human approves again.
 
-Approve sections, not paragraphs.
+Place each note where it clutters the reading least, and use as few notes as possible:
+
+- **A short section:** the note goes at its end. It covers the text above it, back to the nearest heading.
+- **A long section** (longer than a screen, or with subsections approved together): the note goes right under its heading, so the reader knows before reading on. It covers the whole section, subsections included.
+
+The heading tells which is meant: a note under a heading covers that section, a note before a heading covers the text above it. Approve sections, not paragraphs.
 
 ### Fallback: plain text
 
