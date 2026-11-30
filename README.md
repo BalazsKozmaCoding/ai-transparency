@@ -1,6 +1,6 @@
 # AI transparency for documents
 
-<sub>(**[AI transparency](README.md):** proposed by <img src="badges/human.svg" alt="human" align="absmiddle"> · drafted by <img src="badges/ai.svg" alt="AI" align="absmiddle"> · reviewed by <img src="badges/human.svg" alt="human" align="absmiddle"> · approved by <img src="badges/human.svg" alt="human" align="absmiddle"> at `c524e8f`)</sub>
+<sub>(**[AI transparency](README.md):** proposed by <img src="badges/human.svg" alt="human" align="absmiddle"> · drafted by <img src="badges/ai.svg" alt="AI" align="absmiddle"> · reviewed by <img src="badges/human.svg" alt="human" align="absmiddle"> · approved by <img src="badges/human.svg" alt="human" align="absmiddle"> at [`c524e8f`](https://github.com/BalazsKozmaCoding/ai-transparency/compare/c524e8f...main))</sub>
 
 In projects where documents are written with AI, this short line under a document's title tells you how much a person was involved in its creation, so you know what you are reading.
 
@@ -11,7 +11,7 @@ Take this page's own line, above, as an example:
 - **proposed by** <img src="badges/human.svg" alt="human" align="absmiddle">: a person had the idea for the document.
 - **drafted by** <img src="badges/ai.svg" alt="AI" align="absmiddle">: an AI wrote the text.
 - **reviewed by** <img src="badges/human.svg" alt="human" align="absmiddle">: a person read it and commented.
-- **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> at a short code: a person read the whole document and was happy with it. The code names the version they read. The document may have changed since; to see how, compare it with that version in git.
+- **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> at a version: a person read the whole document and was happy with it. The short code is a git commit hash: it names the version of the document the approver read. Click it to see what has changed since.
 
 A blue <img src="badges/human.svg" alt="human" align="absmiddle"> box marks a step a person did, a purple <img src="badges/ai.svg" alt="AI" align="absmiddle"> box a step an AI did. A dash, —, means the step has not happened yet.
 
@@ -30,12 +30,12 @@ The rest of this page is for agents that write documents in a repository that us
 ### The line
 
 ```markdown
-<sub>(**[AI transparency](README.md):** proposed by <img src="badges/human.svg" alt="human" align="absmiddle"> · drafted by <img src="badges/ai.svg" alt="AI" align="absmiddle"> · reviewed by <img src="badges/human.svg" alt="human" align="absmiddle"> · approved by <img src="badges/human.svg" alt="human" align="absmiddle"> at `a1b2c3d`)</sub>
+<sub>(**[AI transparency](README.md):** proposed by <img src="badges/human.svg" alt="human" align="absmiddle"> · drafted by <img src="badges/ai.svg" alt="AI" align="absmiddle"> · reviewed by <img src="badges/human.svg" alt="human" align="absmiddle"> · approved by <img src="badges/human.svg" alt="human" align="absmiddle"> at [`a1b2c3d`](https://github.com/OWNER/REPO/compare/a1b2c3d...BRANCH))</sub>
 ```
 
 It renders as:
 
-<sub>(**[AI transparency](README.md):** proposed by <img src="badges/human.svg" alt="human" align="absmiddle"> · drafted by <img src="badges/ai.svg" alt="AI" align="absmiddle"> · reviewed by <img src="badges/human.svg" alt="human" align="absmiddle"> · approved by <img src="badges/human.svg" alt="human" align="absmiddle"> at `a1b2c3d`)</sub>
+<sub>(**[AI transparency](README.md):** proposed by <img src="badges/human.svg" alt="human" align="absmiddle"> · drafted by <img src="badges/ai.svg" alt="AI" align="absmiddle"> · reviewed by <img src="badges/human.svg" alt="human" align="absmiddle"> · approved by <img src="badges/human.svg" alt="human" align="absmiddle"> at [`a1b2c3d`](#approval-and-the-commit-hash))</sub>
 
 Each value is a small badge: blue for `human`, purple for `AI`. Two colours and nothing else, so the line stays balanced and quick to read. The short form below has no badges: with no person involved there is nothing to set apart. The words are always written this way: `human` in lower case, `AI` in upper case.
 
@@ -64,7 +64,7 @@ A step not done yet is a plain dash, `—`.
 
 ### Approval and the commit hash
 
-The hash names the commit whose version of the document was approved; a commit cannot contain its own hash, so it is the commit before the one that writes the approval. The approval records that the whole document was approved once, at that version. Later edits do not change or remove it, and nothing checks for them: a reader who wants to know what changed since compares the document with that commit. A new approval replaces the hash.
+The hash names the commit whose version of the document was approved; a commit cannot contain its own hash, so it is the commit before the one that writes the approval. The approval records that the whole document was approved once, at that version. Later edits do not change or remove it. The hash links to GitHub's comparison of that commit with the branch (`https://github.com/OWNER/REPO/compare/a1b2c3d...BRANCH`, e.g. `main`), so a reader sees what changed since. Outside GitHub, write the hash without the link. A new approval replaces the hash.
 
 ### Approving section by section
 
