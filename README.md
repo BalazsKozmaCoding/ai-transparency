@@ -23,10 +23,7 @@ When the whole document is not approved yet, parts of it can be. An approved par
 
 <sub>(<a href="#section-by-section-approval">approved</a> at <code>a1b2c3d</code>)</sub>
 
-- **On the left under a heading,** like the line at the top: it covers that whole section.
-- **In the bottom right corner at the end of a part:** it covers the text above it, back to the nearest heading.
-
-It means a person read that part and accepted it. The hash names the version they read; click it to see what has changed since. Parts without a note are not approved yet, and the line at the top says **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> **in marked sections**.
+On the left under a heading, like the line at the top, the note covers that whole section; in the bottom right corner at the end of a part, it covers the text above it, back to the nearest heading. It means a person read that part and accepted it. The hash names the version they read; click it to see what has changed since. Parts without a note are not approved yet, and the line at the top says **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> **in marked sections**.
 
 ## Writing the line (for AI agents)
 
