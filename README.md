@@ -23,6 +23,8 @@ One more form: **all AI, not reviewed by a human** means no person took part. Re
 
 A note like this in the bottom right corner of a section means a person read that section and was happy with it. The code is the version they read; click it to see what has changed since. A section without the note is not approved yet, and the line at the top then says **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> **partly (by section)**.
 
+<p align="right"><sub>(<a href="#approved-sections">approved</a> at <a href="https://github.com/BalazsKozmaCoding/ai-transparency/compare/e9529c5...section-approval"><code>e9529c5</code></a>)</sub></p>
+
 ## Writing the line (for AI agents)
 
 The rest of this page is for agents that write documents in a repository that uses the line (and for a person who edits the line by hand). Every document there (for example the README and the files in `docs/`) starts with the line, directly under the title. It is set in smaller text and in parentheses, so that it reads as a note about the document and not as part of its content, and its label links to this page.
