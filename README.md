@@ -21,7 +21,7 @@ One more form: **all AI, not reviewed by a human** means no person took part. Re
 
 <sub>(<a href="#approved-sections">approved</a> at <code>a1b2c3d</code>)</sub>
 
-A note like this in the bottom right corner of a section means a person read that section and was happy with it. The code is the version they read; click it to see what has changed since. A section without the note is not approved yet, and the line at the top then says **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> **partly (by section)**.
+A note like this in the bottom right corner of a section means a person read that section and was happy with it. The code is the version they read; click it to see what has changed since. A section without the note is not approved yet, and the line at the top then says **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> **in marked sections**.
 
 <p align="right"><sub>(<a href="#approved-sections">approved</a> at <a href="https://github.com/BalazsKozmaCoding/ai-transparency/compare/e9529c5...section-approval"><code>e9529c5</code></a>)</sub></p>
 
@@ -60,7 +60,7 @@ As soon as a person does any step, switch to the full line.
 | proposed by | `human` or `AI` | Whose idea the document was. `AI` when an agent wrote it on its own, for example a worklog |
 | drafted by | `AI`, `human`, or both (`AI` `human`) | Who wrote the text. Both when one wrote and the other edited substantially; the main writer comes first |
 | reviewed by | `human`, `AI`, both, or `—` | Who read it and commented. A review does not approve |
-| approved by | `human` at a short commit hash, `human` partly (by section), or `—` | A human read the whole document as it was at that commit and was happy with it; or only some sections were approved, each ending with its own note (see [Approving section by section](#approving-section-by-section)). Only a human approves |
+| approved by | `human` at a short commit hash, `human` in marked sections, or `—` | A human read the whole document as it was at that commit and was happy with it; or only some sections were approved, each ending with its own note (see [Approving section by section](#approving-section-by-section)). Only a human approves |
 
 A step not done yet is a plain dash, `—`.
 
@@ -79,7 +79,7 @@ A human may approve a document in parts ([Approved sections](#approved-sections)
   ```
 
   The hash links to GitHub's comparison of the approved version with the branch, so readers see what changed since; only changes inside the section count against it. Outside GitHub, write the hash without the link.
-- In the document's line, write **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> **partly (by section)**.
+- In the document's line, write **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> **in marked sections**.
 - When the human approves the whole document at once, remove the section notes and give the line one hash.
 - Do not rewrite the branch's history after an approval: the hash would leave the branch. If it happens, the human approves again.
 
