@@ -68,30 +68,20 @@ The hash names the commit whose version of the document was approved; a commit c
 
 ### Approving section by section
 
-A long document is often read and approved in parts. Then:
+A human may approve a document in parts ([Approved sections](#approved-sections) shows how readers see it):
 
-1. **Each approved section** ends with a short note, right-aligned, after its last paragraph (for a section with subsections: after the last subsection), so it does not draw the eye away from the section's content:
+- At the end of each approved section (after its subsections, if it has any), add a right-aligned note. It is HTML because Markdown cannot align right:
 
-   ```html
-   <p align="right"><sub>(<a href="https://github.com/BalazsKozmaCoding/ai-transparency#approved-sections">approved</a> at <a href="https://github.com/OWNER/REPO/compare/a1b2c3d...BRANCH"><code>a1b2c3d</code></a>)</sub></p>
-   ```
+  ```html
+  <p align="right"><sub>(<a href="https://github.com/BalazsKozmaCoding/ai-transparency#approved-sections">approved</a> at <a href="https://github.com/OWNER/REPO/compare/a1b2c3d...BRANCH"><code>a1b2c3d</code></a>)</sub></p>
+  ```
 
-   It is written in HTML because Markdown cannot align text to the right; inside it, the links and the code are HTML too. There is no badge: only a human approves, so `human` would add nothing. The word **approved** links to the short explanation for readers, [Approved sections](#approved-sections), the way the document's line links its label to this page. The hash link opens GitHub's comparison of the approved version (`a1b2c3d`) with the current state of the branch (`BRANCH`, e.g. `main`), so a reader sees at once what changed since the approval; an empty comparison means nothing did. Outside GitHub (a mirror, a plain-text export) write the hash without the link.
+  The hash links to GitHub's comparison of the approved version with the branch, so readers see what changed since; only changes inside the section count against it. Outside GitHub, write the hash without the link.
+- In the document's line, write **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> **partly (by section)**.
+- When the human approves the whole document at once, remove the section notes and give the line one hash.
+- Do not rewrite the branch's history after an approval: the hash would leave the branch. If it happens, the human approves again.
 
-   The other three steps stay in the document's line under the title; they are the same for the whole document. A section without this note is not approved.
-2. **The document's line** says `approved by` <img src="badges/human.svg" alt="human" align="absmiddle"> `partly (by section)`:
-
-   ```markdown
-   <sub>(**[AI transparency](README.md):** proposed by <img src="badges/human.svg" alt="human" align="absmiddle"> · drafted by <img src="badges/ai.svg" alt="AI" align="absmiddle"> · reviewed by <img src="badges/human.svg" alt="human" align="absmiddle"> · approved by <img src="badges/human.svg" alt="human" align="absmiddle"> partly (by section))</sub>
-   ```
-
-3. **When the human approves the whole document** in one go, the section notes are removed and the document's line gets the usual approval with one hash. Sections that were each approved at different times do not add up to that; their notes stay.
-
-The hash works as for the whole document: it names the commit whose version of that section the human read, and later edits do not change the approval. The comparison shows every change in the repository since that commit; only the changes inside that section count against its approval. A section is a heading with the text under it, down to the next heading of the same or a higher level; an approval of a `##` section covers its `###` subsections too.
-
-Do not rewrite the branch's history (rebase, force-push) after an approval: the approved commit would leave the branch, and its link would no longer compare anything. If it happens anyway, the human approves again.
-
-Approve sections, not paragraphs: smaller parts make more notes than the text can carry.
+Approve sections, not paragraphs.
 
 ### Fallback: plain text
 
