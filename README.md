@@ -19,7 +19,7 @@ One more form: **all AI, not reviewed by a human** means no person took part. Re
 
 ### Approved sections
 
-<p align="right"><sub>(<a href="#approved-sections">approved</a> at <code>a1b2c3d</code>)</sub></p>
+<sub>(<a href="#approved-sections">approved</a> at <code>a1b2c3d</code>)</sub>
 
 A note like this at the end of a section means a person read that section and was happy with it. The code is the version they read; click it to see what has changed since. A section without the note is not approved yet, and the line at the top then says **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> **partly (by section)**.
 
