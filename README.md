@@ -15,11 +15,11 @@ Take this page's own line, above, as an example:
 
 A blue <img src="badges/human.svg" alt="human" align="absmiddle"> box marks a step a person did, a purple <img src="badges/ai.svg" alt="AI" align="absmiddle"> box a step an AI did. A dash, —, means the step has not happened yet.
 
-A document can also be approved part by part. Then the line says **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> **partly (by section)**, and each approved section has its own small line under its heading:
+A document can also be approved part by part. Then the line says **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> **partly (by section)**, and each approved section ends with a small note in the right corner:
 
-<sub>(approved by <img src="badges/human.svg" alt="human" align="absmiddle"> at `a1b2c3d`)</sub>
+<p align="right"><sub><img src="badges/human.svg" alt="human" align="absmiddle"> approved at <code>a1b2c3d</code></sub></p>
 
-A section without such a line is not approved yet.
+In a real document the code is a link: it opens a comparison of the approved version with the current one, so you see what changed since. A section without such a note is not approved yet.
 
 One more form: **all AI, not reviewed by a human** means no person took part. Read it as an AI's notes, for example a worklog.
 
@@ -58,7 +58,7 @@ As soon as a person does any step, switch to the full line.
 | proposed by | `human` or `AI` | Whose idea the document was. `AI` when an agent wrote it on its own, for example a worklog |
 | drafted by | `AI`, `human`, or both (`AI` `human`) | Who wrote the text. Both when one wrote and the other edited substantially; the main writer comes first |
 | reviewed by | `human`, `AI`, both, or `—` | Who read it and commented. A review does not approve |
-| approved by | `human` at a short commit hash, `human` partly (by section), or `—` | A human read the whole document as it was at that commit and was happy with it; or only some sections were approved, each with its own line (see [Approving section by section](#approving-section-by-section)). Only a human approves |
+| approved by | `human` at a short commit hash, `human` partly (by section), or `—` | A human read the whole document as it was at that commit and was happy with it; or only some sections were approved, each ending with its own note (see [Approving section by section](#approving-section-by-section)). Only a human approves |
 
 A step not done yet is a plain dash, `—`.
 
@@ -70,24 +70,28 @@ The hash names the commit whose version of the document was approved; a commit c
 
 A long document is often read and approved in parts. Then:
 
-1. **Each approved section** gets a short line directly under its heading, with the approval only:
+1. **Each approved section** ends with a short note, right-aligned, after its last paragraph (for a section with subsections: after the last subsection), so it does not draw the eye away from the section's content:
 
-   ```markdown
-   <sub>(approved by <img src="badges/human.svg" alt="human" align="absmiddle"> at `a1b2c3d`)</sub>
+   ```html
+   <p align="right"><sub><img src="badges/human.svg" alt="human" align="absmiddle"> approved at <a href="https://github.com/OWNER/REPO/compare/a1b2c3d...BRANCH"><code>a1b2c3d</code></a></sub></p>
    ```
 
-   The other three steps stay in the document's line under the title; they are the same for the whole document. A section without this line is not approved.
+   It is written in HTML because Markdown cannot align text to the right; inside it, the link and the code are HTML too. The link opens GitHub's comparison of the approved version (`a1b2c3d`) with the current state of the branch (`BRANCH`, e.g. `main`), so a reader sees at once what changed since the approval; an empty comparison means nothing did. Outside GitHub (a mirror, a plain-text export) write the hash without the link.
+
+   The other three steps stay in the document's line under the title; they are the same for the whole document. A section without this note is not approved.
 2. **The document's line** says `approved by` <img src="badges/human.svg" alt="human" align="absmiddle"> `partly (by section)`:
 
    ```markdown
    <sub>(**[AI transparency](README.md):** proposed by <img src="badges/human.svg" alt="human" align="absmiddle"> · drafted by <img src="badges/ai.svg" alt="AI" align="absmiddle"> · reviewed by <img src="badges/human.svg" alt="human" align="absmiddle"> · approved by <img src="badges/human.svg" alt="human" align="absmiddle"> partly (by section))</sub>
    ```
 
-3. **When the human approves the whole document** in one go, the section lines are removed and the document's line gets the usual approval with one hash. Sections that were each approved at different times do not add up to that; their lines stay.
+3. **When the human approves the whole document** in one go, the section notes are removed and the document's line gets the usual approval with one hash. Sections that were each approved at different times do not add up to that; their notes stay.
 
-The hash works as for the whole document: it names the commit whose version of that section the human read, and later edits do not change the approval. To see whether a section changed since, compare only that section with that commit; edits elsewhere in the document do not count against it. A section is a heading with the text under it, down to the next heading of the same or a higher level; an approval under a `##` heading covers its `###` subsections too.
+The hash works as for the whole document: it names the commit whose version of that section the human read, and later edits do not change the approval. The comparison shows every change in the repository since that commit; only the changes inside that section count against its approval. A section is a heading with the text under it, down to the next heading of the same or a higher level; an approval of a `##` section covers its `###` subsections too.
 
-Approve sections, not paragraphs: smaller parts make more lines than the text can carry.
+Do not rewrite the branch's history (rebase, force-push) after an approval: the approved commit would leave the branch, and its link would no longer compare anything. If it happens anyway, the human approves again.
+
+Approve sections, not paragraphs: smaller parts make more notes than the text can carry.
 
 ### Fallback: plain text
 
