@@ -19,7 +19,7 @@ One more form: **all AI, not reviewed by a human** means no person took part. Re
 
 ### Approved sections
 
-<p align="right"><sub><a href="#approved-sections">approved</a> at <code>a1b2c3d</code></sub></p>
+<p align="right"><sub>(<a href="#approved-sections">approved</a> at <code>a1b2c3d</code>)</sub></p>
 
 A note like this at the end of a section means a person read that section and was happy with it. The code is the version they read; click it to see what has changed since. A section without the note is not approved yet, and the line at the top then says **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> **partly (by section)**.
 
@@ -73,7 +73,7 @@ A long document is often read and approved in parts. Then:
 1. **Each approved section** ends with a short note, right-aligned, after its last paragraph (for a section with subsections: after the last subsection), so it does not draw the eye away from the section's content:
 
    ```html
-   <p align="right"><sub><a href="https://github.com/BalazsKozmaCoding/ai-transparency#approved-sections">approved</a> at <a href="https://github.com/OWNER/REPO/compare/a1b2c3d...BRANCH"><code>a1b2c3d</code></a></sub></p>
+   <p align="right"><sub>(<a href="https://github.com/BalazsKozmaCoding/ai-transparency#approved-sections">approved</a> at <a href="https://github.com/OWNER/REPO/compare/a1b2c3d...BRANCH"><code>a1b2c3d</code></a>)</sub></p>
    ```
 
    It is written in HTML because Markdown cannot align text to the right; inside it, the links and the code are HTML too. There is no badge: only a human approves, so `human` would add nothing. The word **approved** links to the short explanation for readers, [Approved sections](#approved-sections), the way the document's line links its label to this page. The hash link opens GitHub's comparison of the approved version (`a1b2c3d`) with the current state of the branch (`BRANCH`, e.g. `main`), so a reader sees at once what changed since the approval; an empty comparison means nothing did. Outside GitHub (a mirror, a plain-text export) write the hash without the link.
