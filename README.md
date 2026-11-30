@@ -19,9 +19,7 @@ One more form: **all AI, not reviewed by a human** means no person took part. Re
 
 ### Section-by-section approval
 
-When the whole document is not approved yet, parts of it can be. An approved part is marked with a small note:
-
-<sub>(<a href="#section-by-section-approval">approved</a> at <code>a1b2c3d</code>)</sub>
+When the whole document is not approved yet, parts of it can be. An approved part is marked with a small note: (<a href="#section-by-section-approval">approved</a> at <code>a1b2c3d</code>)
 
 It means a person read that part and accepted it. The hash names the version they read; click it to see what has changed since. The note can go either on the left under a heading, to approve the whole section, or in the bottom right corner at the end of a part, to approve the text above it, up to the nearest heading. Parts without a note are not approved yet, and the document's AI transparency line says **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> **in marked sections**.
 
