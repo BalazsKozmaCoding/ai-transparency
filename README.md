@@ -11,7 +11,7 @@ Take this page's own line, above, as an example:
 - **proposed by** <img src="badges/human.svg" alt="human" align="absmiddle">: a person had the idea for the document.
 - **drafted by** <img src="badges/ai.svg" alt="AI" align="absmiddle">: an AI wrote the text.
 - **reviewed by** <img src="badges/human.svg" alt="human" align="absmiddle">: a person read it and commented.
-- **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> at a version: a person read the whole document and was happy with it. The short code is a git commit hash: it names the version of the document the approver read. Click it to see what has changed since.
+- **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> at a git commit hash: a person read the whole document and was happy with it. The hash is the short code after "at"; it names the version of the document the approver read. Click it to see what has changed since.
 
 A blue <img src="badges/human.svg" alt="human" align="absmiddle"> box marks a step a person did, a purple <img src="badges/ai.svg" alt="AI" align="absmiddle"> box a step an AI did. A dash, —, means the step has not happened yet.
 
