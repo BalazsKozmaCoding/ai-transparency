@@ -17,9 +17,9 @@ A blue <img src="badges/human.svg" alt="human" align="absmiddle"> box marks a st
 
 A document can also be approved part by part. Then the line says **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> **partly (by section)**, and each approved section ends with a small note in the right corner:
 
-<p align="right"><sub><img src="badges/human.svg" alt="human" align="absmiddle"> approved at <code>a1b2c3d</code></sub></p>
+<p align="right"><sub><a href="#approving-section-by-section">approved</a> at <code>a1b2c3d</code></sub></p>
 
-In a real document the code is a link: it opens a comparison of the approved version with the current one, so you see what changed since. A section without such a note is not approved yet.
+Only a person approves, so the note does not repeat the badge; its word **approved** links to the rule on this page. In a real document the code is a link too: it opens a comparison of the approved version with the current one, so you see what changed since. A section without such a note is not approved yet.
 
 One more form: **all AI, not reviewed by a human** means no person took part. Read it as an AI's notes, for example a worklog.
 
@@ -73,10 +73,10 @@ A long document is often read and approved in parts. Then:
 1. **Each approved section** ends with a short note, right-aligned, after its last paragraph (for a section with subsections: after the last subsection), so it does not draw the eye away from the section's content:
 
    ```html
-   <p align="right"><sub><img src="badges/human.svg" alt="human" align="absmiddle"> approved at <a href="https://github.com/OWNER/REPO/compare/a1b2c3d...BRANCH"><code>a1b2c3d</code></a></sub></p>
+   <p align="right"><sub><a href="https://github.com/BalazsKozmaCoding/ai-transparency#approving-section-by-section">approved</a> at <a href="https://github.com/OWNER/REPO/compare/a1b2c3d...BRANCH"><code>a1b2c3d</code></a></sub></p>
    ```
 
-   It is written in HTML because Markdown cannot align text to the right; inside it, the link and the code are HTML too. The link opens GitHub's comparison of the approved version (`a1b2c3d`) with the current state of the branch (`BRANCH`, e.g. `main`), so a reader sees at once what changed since the approval; an empty comparison means nothing did. Outside GitHub (a mirror, a plain-text export) write the hash without the link.
+   It is written in HTML because Markdown cannot align text to the right; inside it, the links and the code are HTML too. There is no badge: only a human approves, so `human` would add nothing. The word **approved** links to this rule, the way the document's line links its label to this page. The hash link opens GitHub's comparison of the approved version (`a1b2c3d`) with the current state of the branch (`BRANCH`, e.g. `main`), so a reader sees at once what changed since the approval; an empty comparison means nothing did. Outside GitHub (a mirror, a plain-text export) write the hash without the link.
 
    The other three steps stay in the document's line under the title; they are the same for the whole document. A section without this note is not approved.
 2. **The document's line** says `approved by` <img src="badges/human.svg" alt="human" align="absmiddle"> `partly (by section)`:
