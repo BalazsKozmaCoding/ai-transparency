@@ -11,7 +11,7 @@ Take this page's own line, above, as an example:
 - **proposed by** <img src="badges/human.svg" alt="human" align="absmiddle">: a person had the idea for the document.
 - **drafted by** <img src="badges/ai.svg" alt="AI" align="absmiddle">: an AI wrote the text.
 - **reviewed by** <img src="badges/human.svg" alt="human" align="absmiddle">: a person read it and commented.
-- **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> at a git commit hash: a person read the whole document and was happy with it. The hash names the version of the document the approver read. Click it to see what has changed since.
+- **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> at a git commit hash: a person read the whole document and accepted it. The hash names the version of the document the approver read. Click it to see what has changed since.
 
 A blue <img src="badges/human.svg" alt="human" align="absmiddle"> box marks a step a person did, a purple <img src="badges/ai.svg" alt="AI" align="absmiddle"> box a step an AI did. A dash, —, means the step has not happened yet.
 
@@ -21,7 +21,7 @@ One more form: **all AI, not reviewed by a human** means no person took part. Re
 
 <sub>(<a href="#approved-sections">approved</a> at <code>a1b2c3d</code>)</sub>
 
-A note like this in the bottom right corner of a section means a person read that section and was happy with it. The code is the version they read; click it to see what has changed since. A section without the note is not approved yet, and the line at the top then says **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> **in marked sections**.
+A note like this in the bottom right corner of a section means a person read that section and accepted it. The code is the version they read; click it to see what has changed since. A section without the note is not approved yet, and the line at the top then says **approved by** <img src="badges/human.svg" alt="human" align="absmiddle"> **in marked sections**.
 
 ## Writing the line (for AI agents)
 
@@ -58,7 +58,7 @@ As soon as a person does any step, switch to the full line.
 | proposed by | `human` or `AI` | Whose idea the document was. `AI` when an agent wrote it on its own, for example a worklog |
 | drafted by | `AI`, `human`, or both (`AI` `human`) | Who wrote the text. Both when one wrote and the other edited substantially; the main writer comes first |
 | reviewed by | `human`, `AI`, both, or `—` | Who read it and commented. A review does not approve |
-| approved by | `human` at a short commit hash, `human` in marked sections, or `—` | A human read the whole document as it was at that commit and was happy with it; or only some sections were approved, each ending with its own note (see [Approving section by section](#approving-section-by-section)). Only a human approves |
+| approved by | `human` at a short commit hash, `human` in marked sections, or `—` | A human read the whole document as it was at that commit and accepted it; or only some sections were approved, each ending with its own note (see [Approving section by section](#approving-section-by-section)). Only a human approves |
 
 A step not done yet is a plain dash, `—`.
 
