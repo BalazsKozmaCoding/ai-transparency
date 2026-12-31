@@ -105,3 +105,17 @@ The badge version also falls back by itself: each badge has its word (`human` or
 ### Badge files
 
 `badges/human.svg` and `badges/ai.svg` in this repository; copy them into your repository (for example to `docs/img/transparency/`). Each is written as an HTML `<img>` with `align="absmiddle"` so that it sits in the middle of the line; a plain Markdown image sits on the baseline and looks raised. Adjust the relative path to where the file is.
+
+## Use it as a skill
+
+The repository is also a skill for AI agents. For Claude Code:
+
+```bash
+git clone https://github.com/BalazsKozmaCoding/ai-transparency ~/.claude/skills/ai-transparency
+```
+
+Then ask: "add the AI transparency line to this document". Other agents that read `SKILL.md` files can use it too: clone it into their skills folder.
+
+## Licence
+
+[MIT](LICENSE): use, copy and change it freely, the badges too.
